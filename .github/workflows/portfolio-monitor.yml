@@ -29,6 +29,8 @@ run-name: >-
    || github.event_name }}
 
 on:
+  schedule:
+    - cron: '17 3 * * *'
   repository_dispatch:
     # The event type IS the run mode — see "Determine mode" below. Anything not
     # listed here cannot trigger this workflow at all, which is what keeps
