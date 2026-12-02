@@ -841,7 +841,7 @@ STRUCTURED OBSERVATIONS:
 ${obsText}
 
 DECISION RULES:
-1. ${watchOnly ? "Recommend every ticker in the observations — all are watch-only (see SCOPE above)." : "Only recommend tickers with allocation need (gap > 0%)."}
+1. ${watchOnly ? "Recommend every ticker in the observations — all are watch-only (see SCOPE above)." : "Only recommend PORTFOLIO tickers with allocation need (gap > 0%) for buy sizing. ALSO return EVERY ticker whose 'Asset type' line says WATCH LIST: rules 9 and 10 apply to them, suggestedBuyValue MUST be 0, and no WATCH LIST ticker may ever be omitted from the output."}
 2. ${watchOnly ? "Rank by signal strength." : "Prioritize tickers with BOTH allocation need AND good entry price."}
 
 STRONG BUY CRITERIA (ALL must be met):
